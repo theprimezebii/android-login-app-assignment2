@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Assignment02</string>
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="register">Don\'t have an account? Register</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="create_account">Create an Account</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register_button">Register</string>
+    <string name="forgot_password_title">Forgot Your Password?</string>
+    <string name="recover_password_button">Recover Password</string>
+    <string name="enter_username">Enter your username</string>
+    <string name="reset_password_title">Reset Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="update_password_button">Update Password</string>
+    <string name="welcome_message">Welcome to Your App!</string>
+</resources>
